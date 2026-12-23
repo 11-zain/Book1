@@ -5,7 +5,7 @@ from psycopg.rows import dict_row
 from fastapi import FastAPI, APIRouter
 from pydantic import BaseModel, Field
 
-load_dotenv()
+load_dotenv(override=True)
 app = FastAPI(title="Chapter 15 practice API")
 router = APIRouter(prefix="/lesson-posts")
 

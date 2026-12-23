@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JomCode workbook</title>
+</head>
+<body>
+  <header><h1>Postlight</h1></header>
+  <nav aria-label="Main"><a href="#posts">Posts</a></nav>
+  <main id="posts">
+    <h2>Community posts</h2>
+    <article>
+      <h3>Hello, JomCode</h3>
+      <p>A community blog built while learning.</p>
+      <a href="#editor">Write a response</a>
+    </article>
+    <form id="editor">
+      <label for="title">Post title</label>
+      <input id="title" name="title" required maxlength="160">
+      <label for="body">Post body</label>
+      <textarea id="body" name="body" required></textarea>
+      <button type="submit">Publish</button>
+    </form>
+  </main>
+  <footer>JomCode Coding Bootcamp</footer>
+</body>
+</html>
+
+<figure>
+  <img src="sample.svg" alt="JomCode practice post image" width="480" height="240">
+  <figcaption>A locally supplied practice image</figcaption>
+</figure>
+
+<label for="title">Post title</label>
+<input id="title" name="title" required maxlength="160">
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JomCode CSS workbook</title>
+  <link rel="stylesheet" href="workbook.css">
+</head>
+<body>
+  <main>
+    <h1>Postlight layout practice</h1>
+    <nav><a href="#posts">Posts</a><a href="#editor">Editor</a></nav>
+    <section class="posts" id="posts">
+      <article class="post featured"><h2>Hello</h2><p>A featured post.</p></article>
+      <article class="post"><h2>Launch</h2><p>A second post.</p></article>
+    </section>
+    <form class="editor" id="editor">
+      <label>Title<input required></label>
+      <label>Body<textarea required></textarea></label>
+      <button>Publish</button><button disabled>Saving...</button>
+    </form>
+  </main>
+</body>
+</html>

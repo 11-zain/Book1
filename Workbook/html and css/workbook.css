@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif;
+  background: #e6d7ff; color: #111111; line-height: 1.6; }
+main { width: min(100% - 2rem, 68rem); margin: auto; }
+a { color: #5b21b6; }
+
+.post { padding: 1.25rem; margin-block: 1rem;
+  border: 1px solid #c4b5fd; border-radius: .75rem;
+  background: #ffffff; }
+.post h2 { margin-top: 0; }
+img { max-width: 100%; height: auto; }
